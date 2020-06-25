@@ -1,3 +1,3 @@
-- 📚 [Data Dictionary](/Data-Dictionary)
+- [📚 Data Dictionary](/Data-Dictionary)
 - 📝 Change Log 
   - [2020/03/23](/2020-March-updates)
