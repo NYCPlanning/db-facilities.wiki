@@ -1,4 +1,3 @@
-## Date refresh (2020/03/23):
 + *acs_daycareheadstart*
     + status: NA
     + comments: discontinued, we are no longer using this data source
