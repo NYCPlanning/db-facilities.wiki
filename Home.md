@@ -1,4 +1,4 @@
-# Facilities database (FacDB)
+# Facilities database (FacDB) 🏭 🏢 🏬 🏥 🏨 🏫 
 ![CI](https://github.com/NYCPlanning/db-facilities-tmp/workflows/CI/badge.svg)
 
 ## About
