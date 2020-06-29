@@ -1,6 +1,6 @@
 # Facilities database (FacDB) 🏭 🏢 🏬 🏥 🏨 🏫 
-![CI](https://github.com/NYCPlanning/db-facilities-tmp/workflows/CI/badge.svg)
-
+![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/NYCPlanning/db-facilities?label=version)
+![Build](https://github.com/NYCPlanning/db-facilities/workflows/Build/badge.svg)
 ## About
 
 The City Planning Facilities Database aggregates more than 35,000 records from 52 different public data sources provided by City, State, and Federal agencies.
