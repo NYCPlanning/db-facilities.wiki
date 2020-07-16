@@ -59,20 +59,8 @@ Since the facility records are aggregated from many datasets designed for differ
 
 **Duplicate Record Removal.** Several of the source datasets have content that overlaps. Duplicate records were identified by querying for all the records that fall within the same BIN or BBL and have the same Facility Subgroup or Type, same Facility Name, or same Oversight Agency. Where duplicate records were identified all but the primary record was removed from the database.
 
-## Sources
+## V. General Constraints Use Limitations
+The facilities database is being provided by the Department of City Planning (DCP) for informational purposes only. DCP does not warrant the completeness, accuracy, content, or fitness for any particular purpose or use of the dataset, nor are any such warranties to be implied or inferred with respect to the dataset as furnished on the website
 
-DCP, DOT, DSNY, HRA, NYPL, NYSED, NYSOPRHP, SBS, HHC, DYCD, NYCHA, NYCDOE, NYSDEC, QPL, NYCDOE, DoiTT, NYSOMH, DCAS, DCLA, NYSOPWDD, BPL, USNPS, DPR, NYSDOH, DCA, DFTA, DOHMH, MOEO, USCOURTS, NYSOASAS, NYSDOCCS, NYCOURTS, NYCDOC, ACS, AMTRAK, BBPC, HRPT, MTA, NYSDOT, PANYNJ, TGI, RIOC
-
-## Disclaimer
-
-The facilities database is being provided by the Department of City Planning (DCP) on the GitHub website for informational purposes only. DCP does not warrant the completeness, accuracy, content, or fitness for any particular purpose or use of the dataset, nor are any such warranties to be implied or inferred with respect to the dataset as furnished on the website
-
+## VI. Legal Constraints Use Limitations
 DCP and the City are not liable for any deficiencies in the completeness, accuracy, content, or fitness for any particular purpose or use of the dataset, or applications utilizing Dataset, provided by any third party. The City Planning Facilities Database (FacDB) is only as good as the source data it aggregates, and the Department of City Planning cannot verify the accuracy of all records. Please read more about specific data and analysis limitations before using this data.
-
-## Compilation Process
-
-Since the facility records are aggregated from many datasets designed for different purposes, the data will be transformed over several stages to reach its final state. The stages are described below and all the scripts used are available on the [NYC Planning GitHub page](https://github.com/NYCPlanning/db-facilities).
-
-## Data Quality
-
-This database and its [interactive map](http://capitalplanning.nyc.gov/facilities) build upon and replace City Planning’s decades-old work on the Selected Facilities and Program Sites Database. Improvements include more facility types, improved data quality, and a restructured database for easier use. We have also automated our data-update processes for the majority of sources. Please read more about the Caveats.
