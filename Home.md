@@ -18,7 +18,7 @@ While each source agency classifies its facilities according to their own naming
 
 Within each of these domains, each record is further categorized into a set of facility groups, subgroups, and types that are intended to make the data easy to navigate and more useful for specific planning purposes. Facility types and names appear as they do in source datasets, wherever possible. A full listing of the facility categories is provided in the data dictionary.
 
-## General information
+### General information
 
 |<!-- -->    | <!-- -->  |
 -- | --
