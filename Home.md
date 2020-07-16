@@ -2,7 +2,7 @@
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/NYCPlanning/db-facilities?label=version)
 ![Build](https://github.com/NYCPlanning/db-facilities/workflows/Build/badge.svg)
 
-## Introduction
+## I. Overview
 
 The City Planning Facilities Database aggregates more than 35,000 records from 52 different public data sources provided by City, State, and Federal agencies.
 
@@ -17,6 +17,18 @@ While each source agency classifies its facilities according to their own naming
 * Administration of Government
 
 Within each of these domains, each record is further categorized into a set of facility groups, subgroups, and types that are intended to make the data easy to navigate and more useful for specific planning purposes. Facility types and names appear as they do in source datasets, wherever possible. A full listing of the facility categories is provided in the data dictionary.
+
+## General information
+
+|<!-- -->    | <!-- -->  |
+-- | --
+Dataset Name | Facilities Database (FacDB)
+Agency Name | Department of City Planning
+Update Frequency | Quarterly
+Dataset Description | Facilities and program sites that are owned, operated, funded, licensed or certified by a City, State, or Federal agency
+Dataset Keywords | Facilities, Education, Child Welfare, Parks, Gardens, Historical Sites, Libraries, Cultural Programs, Public Safety, Emergency Services, Administration of Justice, Health Services, Human Services, Infrastructure, Transportation, Government Administration
+Dataset Category | City Government
+Additional Information | The Department of City Planning aggregates information about 33,000+ facilities and program sites that are owned, operated, funded, licensed or certified by a City, State, or Federal agency in the City of New York into a central database called the City Planning Facilities Database FacDB). These facilities generally help to shape quality of life in the city’s neighborhoods, and this dataset is the basis for a series of planning activities. This public data resource allows all New Yorkers to understand the breadth of government resources in their neighborhoods.
 
 ## Sources
 
