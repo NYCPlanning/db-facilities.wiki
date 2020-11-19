@@ -122,7 +122,10 @@
     + OpenData table name/url: https://hub.arcgis.com/datasets/usdot::ports 
     + Head to url >> api >> copy url from geojson 
 
-     
+- nysdec_lands 
+    + Source: DEC Website 
+    + Source url: http://gis.ny.gov/gisdata/inventories/details.cfm?DSID=1114 
+    + update through recipe app
 
 ## Manually check data for updates: 
 
@@ -182,11 +185,6 @@
     + Source: Foodbank NYC  
     + Source url: http://www.foodbanknyc.org/get-help/ 
     + Go to the expanded view of the google maps. Click “Download KML” under the options (three dots). Instead of “Entire Map,” select “Food Bank For NYC Open Sites.” Select. “Keep data up to date with network link KML (only usable online).“ Go to https://mygeodata.cloud/converter/kmz-to-csv to convert the kmz to csv, then use recipe app to load in the csv 
-
-- nysdec_lands 
-    + Source: DEC Website 
-    + Source url: http://gis.ny.gov/gisdata/inventories/details.cfm?DSID=1114 
-    + **Source update cycle uncertain, run every time until we figure it out** 
 
 - nysed_activeinstitutions 
     + Source: DOCCS NY 
