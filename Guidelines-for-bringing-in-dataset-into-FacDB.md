@@ -7,6 +7,7 @@
     + If BIN exists, use function BN
     + If house number, street name, borough and/or zipcode exist, pass into 1B directly
     + If address, borough and/or zipcode exist, pass into parse address then into 1B directly
+    + If no address, bin, and bbl info exist, pass without geocoding
 
 ## SQL
 1. Do source-specific manipulations in SQL to create the table _{dataset}
