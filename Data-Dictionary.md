@@ -108,6 +108,11 @@
 - **Longform Name**: `Borough`
 - **Description**: Full name of the borough the facility is within
 
+### borocode
+
+- **Longform Name**: `Borough Code`
+- **Description**: The 1 digit of the borough the facility is within
+
 ### bin
 
 - **Longform Name**: `BIN`
@@ -152,6 +157,16 @@
 
 - **Longform Name**: `Council district`
 - **Description**: Council district the facility is within according to Geosupport
+
+### schooldist
+
+- **Longform Name**: `School district`
+- **Description**: School district the facility is within according to Geosupport
+
+### policeprect
+
+- **Longform Name**: `Police precinct`
+- **Description**: Police precinct the facility is within according to Geosupport
 
 ### censtract
 
