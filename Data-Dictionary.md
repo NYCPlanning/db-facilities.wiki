@@ -73,8 +73,8 @@
 - **Longform Name**: `Capacity type`
 - **Description**: Value representing the unit type of capacity, such as beds, visitors, seats, etc.
 
-### proptype
-
+### ~~proptype~~
+- removed from dataset
 - **Longform Name**: `Property type`
 - **Description**: x
 
@@ -138,7 +138,7 @@
 - **Longform Name**: `Y coord`
 - **Description**: Concatenated value of House Number and Street Name of where the facility is located
 
-### commboard
+### cd
 
 - **Longform Name**: `Community district`
 - **Description**: Community District the facility is within according to Geosupport
