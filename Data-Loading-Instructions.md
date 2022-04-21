@@ -124,6 +124,10 @@
     + Source: OpenData 
     + OpenData table name/url: https://data.cityofnewyork.us/dataset/Center-Service-Locations/6smc-7mk6 
 
+- moeo_socialservicesitelocations 
+    + Source: OpenData
+    + https://data.cityofnewyork.us/City-Government/Verified-Locations-for-NYC-City-Funded-Social-Serv/2bvn-ky2h
+
 - usdot_airports 
     + Source: OpenData 
     + OpenData table name/url:  https://hub.arcgis.com/datasets/usdot::airports 
@@ -188,9 +192,6 @@
     + Source: Will receive via email or FTP 
 
 - dsny_mtsgaragemaintenance 
-    + Source: Will receive via email or FTP 
-
-- moeo_socialservicesiteloactions 
     + Source: Will receive via email or FTP 
 
 - foodbankny_foodbanks 
