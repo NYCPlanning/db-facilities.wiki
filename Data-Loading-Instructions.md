@@ -58,27 +58,27 @@
 
 - dsny_garages 
     + Source: OpenData
-    + https://data.cityofnewyork.us/Environment/DSNY-Garages/xw3j-2yxf
+    + OpenData table name/url: https://data.cityofnewyork.us/Environment/DSNY-Garages/xw3j-2yxf
 
 - dsny_specialwastedrop
     + Source: OpenData
-    + https://data.cityofnewyork.us/Environment/DSNY-Special-Waste-Drop-off-Sites/242c-ru4i
+    + OpenData table name/url: https://data.cityofnewyork.us/Environment/DSNY-Special-Waste-Drop-off-Sites/242c-ru4i
 
 - dsny_textiledrop 
     + Source: OpenData
-    + https://data.cityofnewyork.us/Environment/Textile-Drop-Off-Locations-in-NYC/qnjm-wvu5
+    + OpenData table name/url: https://data.cityofnewyork.us/Environment/Textile-Drop-Off-Locations-in-NYC/qnjm-wvu5
 
 - dsny_leafdrop 
     + Source: OpenData
-    + https://data.cityofnewyork.us/Environment/Leaf-Drop-Off-Locations-in-NYC/8i9k-4gi5
+    + OpenData table name/url: https://data.cityofnewyork.us/Environment/Leaf-Drop-Off-Locations-in-NYC/8i9k-4gi5
 
 - dsny_fooddrop 
     + Source: OpenData
-    + https://data.cityofnewyork.us/Environment/Food-Scrap-Drop-Off-Locations-in-NYC/if26-z6xq
+    + OpenData table name/url: https://data.cityofnewyork.us/Environment/Food-Scrap-Drop-Off-Locations-in-NYC/if26-z6xq
 
 - dsny_electronicsdrop 
     + Source: OpenData
-    + https://data.cityofnewyork.us/Environment/Electronics-Drop-Off-Locations-in-NYC/wshr-5vic
+    + OpenData table name/url: https://data.cityofnewyork.us/Environment/Electronics-Drop-Off-Locations-in-NYC/wshr-5vic
 
 -  dycd_afterschoolprograms 
     + Source: OpenData 
@@ -138,7 +138,7 @@
 
 - moeo_socialservicesitelocations 
     + Source: OpenData
-    + https://data.cityofnewyork.us/City-Government/Verified-Locations-for-NYC-City-Funded-Social-Serv/2bvn-ky2h
+    + OpenData table name/url: https://data.cityofnewyork.us/City-Government/Verified-Locations-for-NYC-City-Funded-Social-Serv/2bvn-ky2h
 
 - usdot_airports 
     + Source: OpenData 
