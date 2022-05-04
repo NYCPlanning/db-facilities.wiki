@@ -259,7 +259,3 @@
     + Source:  
     + Source url: https://maps.nyc.gov/prek/data/pka/pka.csv 
 
--  hra_centers 
-    + Source: ? 
-    + OpenData table name/url:? 
-
