@@ -96,6 +96,18 @@
     + Source: OpenData 
     + OpenData table name/url: https://data.cityofnewyork.us/Health/Health-and-Hospitals-Corporation-HHC-Facilities/f7b6-v6v3 
 
+- hra_jobcenters 
+    + Source: OpenData
+    + OpenData table name/url: https://data.cityofnewyork.us/Business/Directory-Of-Job-Centers/9d9t-bmk7
+
+- hra_medicaid 
+    + Source: OpenData
+    + OpenData table name/url: https://data.cityofnewyork.us/City-Government/Medicaid-Offices/ibs4-k445
+
+- hra_snapcenters 
+    + Source: OpenData
+    + OpenData table name/url: https://data.cityofnewyork.us/Social-Services/Directory-of-SNAP-Centers/tc6u-8rnp
+
 - nycha_policeservice 
     + Source: OpenData 
     + OpenData table name/url: https://data.cityofnewyork.us/Housing-Development/NYCHA-PSA-Police-Service-Areas-/72wx-vdjr 
@@ -201,9 +213,6 @@
     + Source: Will receive via email or FTP 
 
 - dot_pedplazas 
-    + Source: Will receive via email or FTP 
-
-- dsny_mtsgaragemaintenance 
     + Source: Will receive via email or FTP 
 
 - foodbankny_foodbanks 
